@@ -1,5 +1,6 @@
 {
   "name": "SolarPath AI",
   "description": "An intelligent solar installation guidance counselor that analyzes your location, budget, and energy needs to recommend the perfect solar setup.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": []
 }
